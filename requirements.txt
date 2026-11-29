@@ -1,0 +1,38 @@
+# Web后端
+fastapi>=0.110
+uvicorn>=0.27
+python-multipart>=0.0.9
+
+# MySQL ORM
+sqlalchemy>=2.0
+pymysql>=1.1
+cryptography>=42.0
+
+# JWT鉴权
+python-jose>=3.3
+passlib>=1.7
+bcrypt>=4.1
+
+# LangChain & LangGraph AI智能体
+langchain>=0.1
+langgraph>=0.0.33
+langchain-ollama>=0.1
+langchain-community>=0.0.29
+langchain-text-splitters>=0.0.1
+
+# Milvus向量数据库
+pymilvus>=2.4
+
+# 本地大模型兼容OpenAI接口
+openai>=1.13
+
+# Streamlit前端
+streamlit>=1.32
+pillow>=10.2
+
+# 环境变量与工具
+python-dotenv>=1.0
+pydantic-settings>=2.2
+pydantic>=2.6
+requests>=2.31
+numpy>=1.26
